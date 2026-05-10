@@ -1,0 +1,12 @@
+.DS_Store
+
+# api key - keep this off github
+config.json
+
+# saved headlines are personal, no need to push these
+headlines/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
